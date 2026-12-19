@@ -34,7 +34,7 @@ FROM `course16.gwz_orders` o
 LEFT JOIN `course16.gwz_ship` sh
   USING (orders_id);
 
-CREATE OR REPLACE VIEW `course16.gwz_finance_day` AS
+CREATE table `course16.gwz_finance_day` AS
 SELECT
   date_date,
   COUNT(orders_id)                   AS nb_transaction,
